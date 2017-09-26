@@ -1,1 +1,20 @@
-Meeting Agendas and Minutes will be posted here.
+### Meeting 1 - September 18, 2017, 4:30 pm, Bennett Library
+
+Agenda
+
+Minutes
+### Meeting 2 - September 19, 2017, 11:30 am, Bennett Library, 2nd Floor
+
+Agenda
+
+Minutes
+### Meeting 3 - September 21, 2017, 11:30 am, ASB 9700
+
+Agenda
+
+Minutes
+### Meeting 4 - September 26, 2017, 11:30 am, ASB 9700
+
+Agenda
+
+Minutes
