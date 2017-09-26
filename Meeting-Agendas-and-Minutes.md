@@ -1,4 +1,4 @@
-### Meeting 1 - September 18, 2017, 4:30 pm, Bennett Library
+### Meeting 1 - September 18, 2017, 4:30 pm, Bennett Library, 2nd Floor
 
 Agenda
 
