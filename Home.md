@@ -1,7 +1,7 @@
 # SFU CMPT 275 Fall 2017 - Group 6 [Team MemTech]  
 Welcome to the wiki for CMPT 275 Group 6's project!
 
-We are creating an app named **Memento** for iOS. 
+We are creating an app named **Memento** for iOS. This app is meant to assist Alzheimer's patients remember important memoriess by allowing them to create a timeline and quizzing them on said memories.
 
 The team will work together through Slack, an instant messaging software, and GitHub. We will meet face to face every Tuesday morning at 11:30am in the CSIL lab to communicate any major topics of interest, including deadlines and progress. Additional meetings may be called as needed. All relevant information will be posted on the team website for easy access.
 
