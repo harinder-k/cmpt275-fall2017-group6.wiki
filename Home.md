@@ -10,4 +10,4 @@ All relevant information will be posted on the team website for easy access.
 3. [Assignment 3: Version 1](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-3:-Version-1)
 4. [Assignment 4: Version 2](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-4:-Version-2)
 5. [Assignment 5: Version 3](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-5:-Version-3)
-6. [Meeting Agendas and Minutes](https://github.com/harinder-k/cmpt275-group6/wiki/Meeting-Agendas-and-Minutes)
+6. [Meeting Agendas and Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Meeting-Agendas-and-Minutes)
