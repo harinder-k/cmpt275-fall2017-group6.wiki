@@ -13,4 +13,4 @@ Agenda
 ### Meeting 4 - September 26, 2017, 11:30 am, ASB 9700
 Agenda
 
-Minutes
+[Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/M4_Sep26.pdf)
