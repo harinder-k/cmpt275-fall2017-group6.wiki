@@ -4,7 +4,7 @@ Tim has taken CMPT 128, 225; ENSC 251, 351. He has done many other courses that 
 [[/Images/FD.jpg|ALT TEXT]]
 ## Fatemeh Darbehani - Developer, QA
 Fatemeh is a 5th year Computer Engineering student who has extensive software development and backgrounds. She has had 2 co-op terms with SAP, developing Visual Analysis Web Applications. Through that, she has developed skills in object- oriented programming. In addition, she has relevant computer science courses in data structures and algorithms and good knowledge of hardware and FPGA design. 
-[[/Images/HS.jpg|ALT TEXT]]
+[[/Images/HK.jpg|ALT TEXT]]
 ## Harinderpal Singh Khakh - Developer, QA
 Harinderpal is a third-year Computer Engineering student with a keen interest in embedded systems and artificial intelligence. He has completed a 4 month co-op term at Archiact Interactive in Vancouver, working in the R&D department. There, he wrote control code for a hexapod robot in C++ and transmitted pictures from a 360 degree camera into a Virtual Reality application using Unity3D and C#. Harinderpal's key skills include object-oriented programming, project documentation and resilient teamwork.
 [[/Images/AM.jpg|ALT TEXT]]
