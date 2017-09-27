@@ -1,7 +1,7 @@
 ### Meeting 1 - September 18, 2017, 4:30 pm, Bennett Library, 2nd Floor
 
 Agenda
-
+[Agenda](/Files/meeting-agendas-and-minutes)
 Minutes
 ### Meeting 2 - September 19, 2017, 11:30 am, Bennett Library, 2nd Floor
 
