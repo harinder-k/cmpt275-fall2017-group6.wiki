@@ -7,7 +7,7 @@ The team will work together through Slack, an instant messaging software, and Gi
 
 Our project can be accessed in one of two ways:
 1. If you have Git installed, you can enter into your bash terminal the following command to download the project to the directory where you are running your bash terminal: git clone https://github.com/harinder-k/cmpt275-fall2017-group6.git
-2. Otherwise, you can go to [this webpage](https://github.com/harinder-k/cmpt275-fall2017-group6) and press the _Clone or Download_ button, and then selected _Download ZIP_. After the download has completed, you can extract the zip file using a program such as [7-Zip](http://www.7-zip.org/download.html) for Windows, [iZip](http://www.izip.com/) for Mac or [PeaZip](https://www.techspot.com/downloads/5078-peazip-for-linux.html) for Linux.
+2. Otherwise, you can go to [this webpage](https://github.com/harinder-k/cmpt275-fall2017-group6) and press the _Clone or Download_ button, and then select _Download ZIP_. After the download has completed, you can extract the zip file using a program such as [7-Zip](http://www.7-zip.org/download.html) for Windows, [iZip](http://www.izip.com/) for Mac or [PeaZip](https://www.techspot.com/downloads/5078-peazip-for-linux.html) for Linux.
 
 ## Table of Contents
 1. [Assignment 1: Project Plan](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-1:-Project-Plan)
