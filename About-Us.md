@@ -1,6 +1,7 @@
 [[/Images/TW.jpg|ALT TEXT]]
 ## Tim Woinoski - Project Manager
-Tim has taken CMPT 128, 225; ENSC 251, 351. He has done many other courses that might be useful for computing including mathematics classes and online classes about machine learning. He did a Co-op with WWEST in the summer of 2017. There, Tim helped develop 2 apps, one an image processing app and one a sound processing app. His team used Qt and SDL to develop them on Qt and Microsoft Visual Studio. When developing, he learned how to use a version control tool known as Git. He also learned about team work and team management.
+Tim is a fourth year computer engineering student. He has taken CMPT 128, 225; ENSC 251, 351 and many other courses that might be useful for computing including mathematics classes and online classes about machine learning. Tim has completed a four month Co-op with WWEST in the summer of 2017, he helped develop 2 apps. One app, an image processing app and one a sound processing app. Qt and SDL libraries where used to develop the apps which were completed and tested using Qt and Microsoft Visual Studios. When developing with WWEST Tim gained experience using version control software method known as Git. He also learned about team work and team management. Tim’s main attributes are work ethic and organization. 
+
 [[/Images/FD.jpg|ALT TEXT]]
 ## Fatemeh Darbehani - Developer, QA
 Fatemeh is a 5th year Computer Engineering student who has extensive software development and backgrounds. She has had 2 co-op terms with SAP, developing Visual Analysis Web Applications. Through that, she has developed skills in object- oriented programming. In addition, she has relevant computer science courses in data structures and algorithms and good knowledge of hardware and FPGA design. 
