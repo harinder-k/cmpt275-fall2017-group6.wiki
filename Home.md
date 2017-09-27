@@ -6,7 +6,7 @@ All relevant information will be posted on the team website for easy access.
 
 ## Table of Contents
 1. [Assignment 1: Project Plan](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-1:-Project-Plan)
-2. [Assignment 2: Requirements and Initial Design](https://github.com/harinder-k/cmpt275-group6/wiki/Assignment-2:-Requirements-and-Initial-Design)
+2. [Assignment 2: Requirements and Initial Design](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-2:-Requirements-and-Initial-Design)
 3. [Assignment 3: Version 1](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-3:-Version-1)
 4. [Assignment 4: Version 2](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-4:-Version-2)
 5. [Assignment 5: Version 3](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Assignment-5:-Version-3)
