@@ -7,10 +7,10 @@
 
 [Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/M2_Sep19.pdf)
 ### Meeting 3 - September 21, 2017, 11:30 am, ASB 9700
-Agenda
+[Agenda](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/A3_Sep21.pdf)
 
 [Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/M3_Sep21.pdf)
 ### Meeting 4 - September 26, 2017, 11:30 am, ASB 9700
-Agenda
+[Agenda](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/A4_Sep26.pdf)
 
 [Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/M4_Sep26.pdf)
