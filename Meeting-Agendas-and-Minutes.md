@@ -14,3 +14,17 @@
 [Agenda](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/A4_Sep26.pdf)
 
 [Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/M4_Sep26.pdf)
+### Meeting 5 - October 3, 2017, 11:30 am, ASB 9700
+[Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/Meeting_minutes_Oct3.docx)
+### Meeting 6 - October 10, 2017, 11:30 am, ASB 9700
+[Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/Meeting_minutes_Oct10.docx)
+### Meeting 7 - October 16, 2017, 11:30 am, ASB 9700
+[Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/Meeting_minutes_Oct16.docx)
+### Meeting 8 - October 26, 2017, 11:30 am, ASB 9700
+[Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/Meeting_minutes_Oct26.docx)
+### Meeting 9 - October 31, 2017, 11:30 am, ASB 9700
+[Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/Meeting_minutes_Oct31.docx)
+### Meeting 10 - November 10, 2017, 11:30 am, ASB 9700
+[Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/Meeting_minutes_Nov10.docx)
+### Meeting 11 - November 21, 2017, 11:30 am, ASB 9700
+[Minutes](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/meeting-agendas-and-minutes/Meeting_minutes_Nov21.docx)
