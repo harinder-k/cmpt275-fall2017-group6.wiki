@@ -2,4 +2,4 @@
 
 [Presentation](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/Assignment3/MEMEnto.pptx)
 
-[Updated Design Document](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/Assignment3/Group-06-Design.pdf)
+[Updated Design Document](https://github.com/harinder-k/cmpt275-fall2017-group6/wiki/Files/Assignment3/Group-06-Design.docx)
